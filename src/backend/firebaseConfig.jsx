@@ -7,12 +7,13 @@ import {getFirestore} from "firebase/firestore";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBjOO4gGr8iBvNr1D8ConkQxfRvTBDgxbQ",
-  authDomain: "crud-ems-eca3d.firebaseapp.com",
-  projectId: "crud-ems-eca3d",
-  storageBucket: "crud-ems-eca3d.firebasestorage.app",
-  messagingSenderId: "434053866448",
-  appId: "1:434053866448:web:ae57f7c0fed755b7ea8fd5"
+  apiKey: "AIzaSyCbHeEfQto-iRnjC7P92NNZo6U_86alQq8",
+  authDomain: "vicky-ems.firebaseapp.com",
+  projectId: "vicky-ems",
+  storageBucket: "vicky-ems.firebasestorage.app",
+  messagingSenderId: "360385534706",
+  appId: "1:360385534706:web:edce043423205709884e6b",
+  measurementId: "G-EXNZPST2GB"
 };
 
 
